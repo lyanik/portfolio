@@ -14,7 +14,7 @@
 <g transform="rotate(255 330 170)"><path d="M330 170 q8 -40 2 -88 q-10 40 -2 88z" fill="#e4f4c5"/></g>
 <circle cx="330" cy="170" r="7" fill="#193d34" stroke="#e4f4c5" stroke-width="3"/>
 <rect x="234" y="78" width="192" height="182" fill="none" stroke="#d8f176" stroke-width="2.5"/>
-<rect x="234" y="54" width="128" height="24" fill="#d8f176"/><text x="242" y="71" font-size="13" font-weight="700" fill="#193d34">inspect · turbine</text>
+<rect x="234" y="54" width="128" height="24" fill="#d8f176"/><text x="242" y="71" font-size="13" font-weight="700" fill="#193d34">inspect: turbine</text>
 <rect x="512" y="234" width="12" height="12" fill="#8fa79b"/>
 <rect x="524" y="234" width="12" height="12" fill="#a9bfb2"/>
 <rect x="512" y="246" width="12" height="12" fill="#7c968a"/>
@@ -38,6 +38,6 @@
 <rect x="512" y="318" width="12" height="12" fill="#7c968a"/>
 <rect x="524" y="318" width="12" height="12" fill="#b6c9bd"/>
 <rect x="486" y="222" width="76" height="108" fill="none" stroke="#e4f4c5" stroke-width="1.5" stroke-dasharray="5 4"/>
-<rect x="486" y="198" width="118" height="24" fill="#e4f4c5"/><text x="494" y="215" font-size="13" font-weight="700" fill="#193d34">person · blurred</text>
+<rect x="486" y="198" width="118" height="24" fill="#e4f4c5"/><text x="494" y="215" font-size="13" font-weight="700" fill="#193d34">person: blurred</text>
 <text x="56" y="366" font-size="13" fill="#e4f4c5">Inspect the asset. Protect the people.</text>
 </svg>
